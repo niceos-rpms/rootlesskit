@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "v2.3.5.tar.gz",
+      "gost12": "7ca8b8ac48fd5120748a079c04a05da3fc7879d12463344b5a3a99aab1b48dbc",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "v2.3.5.tar.gz",
+      "remote_url": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.5.tar.gz",
+      "sha256": "529ae39da0344e556ae2f02f1402aeaf11c4d11c54fd70a2d387f00c52a9cfc2",
+      "size": 80262,
+      "token": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.5.tar.gz",
+      "wanted": "v2.3.5.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "rootlesskit",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.3.5-1",
+    "name": "rootlesskit",
+    "release": "1",
+    "version": "2.3.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "rootlesskit.spec",
+    "gost12": "e2b0c7e127f276e3dfd9309d88b02658af17e5dcbad0eda3859b21fd44603b9d",
+    "preprocessed_sha256": "3e3c3e34a90af1c149bd29a06d63c6ed6fcab836c86d697de7d339a9d2bfd885",
+    "sha256": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98"
+  }
+}

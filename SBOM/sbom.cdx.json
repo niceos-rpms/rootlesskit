@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rootless-containers/rootlesskit"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "rootlesskit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rootlesskit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.3.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "54d08e4c67ab3d1dacededc36f9ee83522d075c2ba2918c41a9e055a0a57abee"
+        }
+      ],
+      "purl": "pkg:rpm/rootlesskit@2.3.5-1",
+      "type": "library",
+      "version": "2.3.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "529ae39da0344e556ae2f02f1402aeaf11c4d11c54fd70a2d387f00c52a9cfc2"
+        }
+      ],
+      "name": "v2.3.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v2.3.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rootless-containers/rootlesskit"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "rootlesskit",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rootlesskit"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.3.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "54d08e4c67ab3d1dacededc36f9ee83522d075c2ba2918c41a9e055a0a57abee"
+        }
+      ],
+      "purl": "pkg:rpm/rootlesskit@2.3.5-1",
+      "type": "library",
+      "version": "2.3.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

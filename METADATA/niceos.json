@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:rootless-containers:rootlesskit:*:*:*:*:*:*:*:*",
+      "reason": "github rootless-containers/rootlesskit"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:rootlesskit:rootlesskit:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "go"
+    ],
+    "Conflicts": [
+      "docker-rootless < 27.3.0-1"
+    ],
+    "Requires": [
+      "fuse",
+      "libslirp",
+      "slirp4netns"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/rootlesskit@2.3.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "54d08e4c67ab3d1dacededc36f9ee83522d075c2ba2918c41a9e055a0a57abee",
+  "metadata_format": 2,
+  "package_dir": "rootlesskit",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/rootlesskit.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v2.3.5.tar.gz",
+        "gost12": "7ca8b8ac48fd5120748a079c04a05da3fc7879d12463344b5a3a99aab1b48dbc",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v2.3.5.tar.gz",
+        "remote_url": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.5.tar.gz",
+        "sha256": "529ae39da0344e556ae2f02f1402aeaf11c4d11c54fd70a2d387f00c52a9cfc2",
+        "size": 80262,
+        "token": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.5.tar.gz",
+        "wanted": "v2.3.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.3.5-1",
+    "gost12": "e2b0c7e127f276e3dfd9309d88b02658af17e5dcbad0eda3859b21fd44603b9d",
+    "license": "Apache-2.0",
+    "name_tag": "rootlesskit",
+    "preprocessed_sha256": "3e3c3e34a90af1c149bd29a06d63c6ed6fcab836c86d697de7d339a9d2bfd885",
+    "release": "1",
+    "sha256": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98",
+    "summary": "RootlessKit is a set of tools for running containers without root privileges",
+    "url": "https://github.com/rootless-containers/rootlesskit",
+    "version": "2.3.5"
+  },
+  "upstream_hints": {
+    "github": [
+      "rootless-containers/rootlesskit"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
