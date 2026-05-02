@@ -5,7 +5,7 @@ Version:        2.3.6
 Release:        1%{?dist}
 License:        Apache-2.0
 URL:            https://github.com/rootless-containers/rootlesskit
-Source0:        https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v%{version}.tar.gz
+Source0:        https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v%{version}.tar.gz#%{name}-%{version}.tar.gz
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
