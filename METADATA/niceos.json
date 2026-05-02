@@ -31,7 +31,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/rootlesskit@2.3.5-1"
+    "purl_rpm": "pkg:rpm/rootlesskit@2.3.6-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -41,13 +41,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "54d08e4c67ab3d1dacededc36f9ee83522d075c2ba2918c41a9e055a0a57abee",
+  "lock_sha256": "231e55b44edc7bf09db4c661fafca21c5dc061ab6962f7a4526eeba7a323da6c",
   "metadata_format": 2,
   "package_dir": "rootlesskit",
   "package_dir_policy": "spec-basename",
@@ -69,16 +69,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "v2.3.5.tar.gz",
-        "gost12": "7ca8b8ac48fd5120748a079c04a05da3fc7879d12463344b5a3a99aab1b48dbc",
+        "dst_name": "rootlesskit-2.3.6.tar.gz",
+        "gost12": "0c74f1e1af1d54f108e73009486548619657a973638c8c5841d676dc2a37ab65",
         "index": 0,
         "kind": "Source",
-        "pool_path": "v2.3.5.tar.gz",
-        "remote_url": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.5.tar.gz",
-        "sha256": "529ae39da0344e556ae2f02f1402aeaf11c4d11c54fd70a2d387f00c52a9cfc2",
-        "size": 80262,
-        "token": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.5.tar.gz",
-        "wanted": "v2.3.5.tar.gz"
+        "pool_path": "rootlesskit-2.3.6.tar.gz",
+        "remote_url": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.6.tar.gz#rootlesskit-2.3.6.tar.gz",
+        "sha256": "b491ae9a444f5f4cb925913dfa12ad7a2bcd8aa149114df7afb2fa921359b6e1",
+        "size": 80368,
+        "token": "https://github.com/rootless-containers/rootlesskit/archive/refs/tags/v2.3.6.tar.gz#rootlesskit-2.3.6.tar.gz",
+        "wanted": "rootlesskit-2.3.6.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -87,16 +87,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "2.3.5-1",
-    "gost12": "e2b0c7e127f276e3dfd9309d88b02658af17e5dcbad0eda3859b21fd44603b9d",
+    "evr": "2.3.6-1",
+    "gost12": "dc9e1f94e602dfd3211f4d082a1e30199764c30d8291743b0397e5b0e2bbb4b5",
     "license": "Apache-2.0",
     "name_tag": "rootlesskit",
-    "preprocessed_sha256": "3e3c3e34a90af1c149bd29a06d63c6ed6fcab836c86d697de7d339a9d2bfd885",
+    "preprocessed_sha256": "79b5c16109609ff9b9b57a0ff25acb793ffc97c3122f0bafb1974c2e34cf325a",
     "release": "1",
-    "sha256": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98",
+    "sha256": "caa038ea560907ec427b75e90ca0d21278b90e4699c1ccfa50d103fb6f483afd",
     "summary": "RootlessKit is a set of tools for running containers without root privileges",
     "url": "https://github.com/rootless-containers/rootlesskit",
-    "version": "2.3.5"
+    "version": "2.3.6"
   },
   "upstream_hints": {
     "github": [

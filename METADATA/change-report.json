@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:rootlesskit-2.3.6.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "rootlesskit",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "2.3.5-1",
+        "changed": true,
+        "new": "2.3.6-1",
         "old": "2.3.5-1"
       },
       "name": {
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "2.3.5",
+        "changed": true,
+        "new": "2.3.6",
         "old": "2.3.5"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "rootlesskit-2.3.6.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "v2.3.5.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98",
+      "changed_vs_lock": true,
+      "dst_sha256": "caa038ea560907ec427b75e90ca0d21278b90e4699c1ccfa50d103fb6f483afd",
       "exists_in_core": true,
-      "new_sha256": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98",
+      "new_sha256": "caa038ea560907ec427b75e90ca0d21278b90e4699c1ccfa50d103fb6f483afd",
       "old_lock_sha256": "f9fb042073e5b03c8632356ddabca0ea35409845ee621b6548c1b55ff35b6d98"
     },
     "spec_file": "rootlesskit.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "rootlesskit",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260502T142101Z"
 }
